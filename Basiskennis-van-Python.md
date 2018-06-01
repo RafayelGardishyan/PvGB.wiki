@@ -2,7 +2,7 @@
 ## Alles waar je mee moet beginnen
 
 ### Paragrafen
-1. Print, Input, Variables en Comments
+1. [Print, Input, Variables en Comments](https://github.com/RafayelGardishyan/PvGB/wiki/Print,-Input,-Variables-en-Comments)
 2. Logica
 3. Type Converters
 4. Loops
