@@ -14,5 +14,5 @@ _i:  Optioneel. Nodig als je je programma vanuit CMD/Terminal wil starten, bewer
 -- Rafayel Gardishyan
 
 ### Hoofdstukken
-1. Basiskennis Python
+1. [Basiskennis Python](https://github.com/RafayelGardishyan/PvGB/wiki/Basiskennis-van-Python)
 2. GUI's met Python
