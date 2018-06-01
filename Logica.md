@@ -4,3 +4,5 @@ if input() == "Hallo":
     print("Hoi") 
 ```
 Wat dit programma doet is “Hoi” printen als de gebruiker Hallo intoetst.
+
+(Opdracht: Opdracht 1)
